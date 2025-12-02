@@ -27,20 +27,18 @@ An Android application for managing materials and classes within an educational 
 
 ## Screenshots
 
-<img src='/screenshot/Signin.png'/>
-<img src='/screenshot/login.png'/>
+<img src='/screenshot/Signin.png'   width='30%' height='30%'/>
+<img src='/screenshot/login.png'   width='30%' height='30%'/>
 
-<img src='/screenshot/dash.png'/>
+<img src='/screenshot/dash.png'  width='30%' height='30%'/>
 
-<img src='/screenshot/class.png'/>
-<img src='/screenshot/material.png'/>
+<img src='/screenshot/class.png' width='30%' height='30%'/>
+<img src='/screenshot/material.png'  width='30%' height='30%'/>
 
-<img src='https://github.com/user-attachments/assets/d2511686-e2bc-43fd-925f-f1dd1aa1aa7e' width='30%' height='30%'/>
-
-<img src='https://github.com/user-attachments/assets/799788c8-eb98-4d59-8fb5-49b8b3ceaf54'/>
-<img src='https://github.com/user-attachments/assets/984a9719-5cbb-41a7-89ca-a28b79fda980'/>
-<img src='https://github.com/user-attachments/assets/2eb45a0a-1220-4282-aa7e-53609f17de95'/>
-
+<img src='/screenshot/EDITCLASS.png' width='30%' height='30%'/>
+<img src='/screenshot/EDITMATERAL.png' width='30%' height='30%'/>
+<img src='/screenshot/DELETE.png' width='30%' height='30%'/>
+<img src='/screenshot/DELETEC.png' width='30%' height='30%'/>
 
 
 
